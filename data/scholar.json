@@ -2,11 +2,11 @@
   "source": "google_scholar (serpapi)",
   "author_id": "9XM_AuIAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=9XM_AuIAAAAJ",
-  "updated": "2026-11-23T13:05:36Z",
+  "updated": "2026-11-30T13:55:20Z",
   "since_year": 2021,
   "citations": {
-    "all": 5513,
-    "since": 4967
+    "all": 5552,
+    "since": 5005
   },
   "h_index": {
     "all": 36,
@@ -26,30 +26,30 @@
     "2021": 275,
     "2022": 477,
     "2023": 622,
-    "2024": 835,
-    "2025": 1223,
-    "2026": 1484
+    "2024": 836,
+    "2025": 1227,
+    "2026": 1514
   },
   "publications": [
     {
       "title": "AI literacy and its implications for prompt engineering strategies",
       "year": 2024,
-      "citations": 912
+      "citations": 926
     },
     {
       "title": "Capturing the complexity of gamification elements: a holistic approach for analysing existing and deriving novel gamification designs",
       "year": 2020,
-      "citations": 310
+      "citations": 311
     },
     {
       "title": "How to leverage anthropomorphism for chatbot service interfaces: The interplay of communication style and personification",
       "year": 2023,
-      "citations": 300
+      "citations": 307
     },
     {
       "title": "Charting the evolution and future of conversational agents: A research agenda along five waves and new frontiers",
       "year": 2024,
-      "citations": 216
+      "citations": 221
     },
     {
       "title": "Value co-creation in smart services: a functional affordances perspective on smart personal assistants",
@@ -79,7 +79,7 @@
     {
       "title": "What do you mean? A review on recovery strategies to overcome conversational breakdowns of conversational agents",
       "year": 2021,
-      "citations": 127
+      "citations": 128
     },
     {
       "title": "Understanding the design elements affecting user acceptance of intelligent agents: Past, present and future",
@@ -124,7 +124,7 @@
     {
       "title": "Towards a trust reliance paradox? exploring the gap between perceived trust in and reliance on algorithmic advice",
       "year": 2021,
-      "citations": 69
+      "citations": 70
     },
     {
       "title": "Lawfulness by design–development and evaluation of lawful design patterns to consider legal requirements",
@@ -157,14 +157,14 @@
       "citations": 53
     },
     {
-      "title": "Voice as a contemporary frontier of interaction design",
-      "year": 2021,
+      "title": "How to achieve ethical persuasive design: A review and theoretical propositions for information systems",
+      "year": 2022,
       "citations": 52
     },
     {
-      "title": "How to achieve ethical persuasive design: A review and theoretical propositions for information systems",
-      "year": 2022,
-      "citations": 50
+      "title": "Voice as a contemporary frontier of interaction design",
+      "year": 2021,
+      "citations": 52
     },
     {
       "title": "Flipping the Classroom–IT-unterstützte Lerneraktivierung zur Verbesserung des Lernerfolges einer universitären Massenlehrveranstaltung",
@@ -292,6 +292,11 @@
       "citations": 24
     },
     {
+      "title": "Engaging students through interactive learning videos in higher education: developing a creation process and design patterns for interactive learning videos",
+      "year": 2024,
+      "citations": 22
+    },
+    {
       "title": "How customers trust mobile marketing applications",
       "year": 2013,
       "citations": 22
@@ -304,11 +309,6 @@
     {
       "title": "Uncovering the mechanisms of common ground in human–agent interaction: review and future directions for conversational agent research",
       "year": 2026,
-      "citations": 20
-    },
-    {
-      "title": "Engaging students through interactive learning videos in higher education: developing a creation process and design patterns for interactive learning videos",
-      "year": 2024,
       "citations": 20
     },
     {
@@ -369,7 +369,7 @@
     {
       "title": "Common ground improves learning with conversational agents",
       "year": 2026,
-      "citations": 13
+      "citations": 14
     },
     {
       "title": "Shared digital artifacts–Co-creators as beneficiaries in microlearning development",
@@ -432,6 +432,11 @@
       "citations": 10
     },
     {
+      "title": "An Explorative Diary Study of AI-Generated Podcasts in University Education: Benefits, Challenges, and Future Directions",
+      "year": 2025,
+      "citations": 9
+    },
+    {
       "title": "Disentangling the Influence of Mobile Learning Usability and Its Determinants–PLS-SEM and Importance-Performance Investigation",
       "year": 2024,
       "citations": 9
@@ -440,11 +445,6 @@
       "title": "Understanding IT-Culture Conflicts to Drive Successful Technochange Projects–a Case Study",
       "year": 2017,
       "citations": 9
-    },
-    {
-      "title": "An Explorative Diary Study of AI-Generated Podcasts in University Education: Benefits, Challenges, and Future Directions",
-      "year": 2025,
-      "citations": 8
     },
     {
       "title": "Designing for cultural values: Towards a theory-motivated method for culture-sensitive adaptation of information systems",
@@ -517,6 +517,11 @@
       "citations": 5
     },
     {
+      "title": "Die Kodifizierung von Gestaltungswissen in interdisziplinären Entwurfsmustern-Lösungen im Spannungsfeld zwischen Rechtsverträglichkeit und Dienstleistungsqualität",
+      "year": 2020,
+      "citations": 5
+    },
+    {
       "title": "The impact of procedural scaffolding on mobile learning outcomes",
       "year": 2017,
       "citations": 5
@@ -542,17 +547,22 @@
       "citations": 4
     },
     {
+      "title": "Investigating Relevant Data in Automotive Procurement Departments: External Shocks as Transparency Creator for Data Deficits in Decision-Making",
+      "year": 2023,
+      "citations": 4
+    },
+    {
       "title": "The hidden value of patterns–using design patterns to whitebox technology development in legal assessments",
       "year": 2021,
       "citations": 4
     },
     {
-      "title": "Designing effective privacy nudges in digital environments: a design science research approach: research-in-progress",
+      "title": "Handlungsbroschüre. Anforderungs-und Entwurfsmuster zur rechtsverträglichen und qualitätszentrierten Gestaltung kontextsensitiver Applikationen (AnEkA). Handlungsempfehlungen …",
       "year": 2020,
       "citations": 4
     },
     {
-      "title": "Die Kodifizierung von Gestaltungswissen in interdisziplinären Entwurfsmustern-Lösungen im Spannungsfeld zwischen Rechtsverträglichkeit und Dienstleistungsqualität",
+      "title": "Designing effective privacy nudges in digital environments: a design science research approach: research-in-progress",
       "year": 2020,
       "citations": 4
     },
@@ -567,13 +577,13 @@
       "citations": 4
     },
     {
-      "title": "Designing for Trust: Integrating Self-referencing in Large Language Model-Based Health Coaching",
-      "year": 2025,
+      "title": "Do human trust models transfer to AI? a necessary condition analysis of interpersonal trust antecedents in large language model-based coaching",
+      "year": 2026,
       "citations": 3
     },
     {
-      "title": "Investigating Relevant Data in Automotive Procurement Departments: External Shocks as Transparency Creator for Data Deficits in Decision-Making",
-      "year": 2023,
+      "title": "Designing for Trust: Integrating Self-referencing in Large Language Model-Based Health Coaching",
+      "year": 2025,
       "citations": 3
     },
     {
@@ -589,11 +599,6 @@
     {
       "title": "Alexa, are you still there? Understanding the habitual use of AI-based voice assistants",
       "year": 2021,
-      "citations": 3
-    },
-    {
-      "title": "Handlungsbroschüre. Anforderungs-und Entwurfsmuster zur rechtsverträglichen und qualitätszentrierten Gestaltung kontextsensitiver Applikationen (AnEkA). Handlungsempfehlungen …",
-      "year": 2020,
       "citations": 3
     },
     {
@@ -615,11 +620,6 @@
       "title": "How technology-enhanced scaffolding contributes to problem-solving outcomes in management education",
       "year": 2017,
       "citations": 3
-    },
-    {
-      "title": "Do human trust models transfer to AI? a necessary condition analysis of interpersonal trust antecedents in large language model-based coaching",
-      "year": 2026,
-      "citations": 2
     },
     {
       "title": "Mining Hidden Prompt Engineering Patterns with Formal Concept Analysis and Association Rules",
@@ -1094,26 +1094,26 @@
   ],
   "openalex": {
     "id": "https://openalex.org/A5083020821",
-    "cited_by_count": 4098,
-    "works_count": 207,
+    "cited_by_count": 4197,
+    "works_count": 206,
     "h_index": 30,
-    "i10_index": 70,
+    "i10_index": 71,
     "counts_by_year": {
       "2013": 0,
-      "2014": 21,
-      "2015": 33,
-      "2016": 24,
-      "2017": 47,
+      "2014": 14,
+      "2015": 21,
+      "2016": 20,
+      "2017": 39,
       "2018": 32,
-      "2019": 56,
-      "2020": 124,
-      "2021": 207,
-      "2022": 299,
-      "2023": 455,
-      "2024": 630,
-      "2025": 996,
-      "2026": 1174
+      "2019": 53,
+      "2020": 112,
+      "2021": 201,
+      "2022": 323,
+      "2023": 464,
+      "2024": 648,
+      "2025": 1039,
+      "2026": 1231
     },
-    "fetched": "2026-11-23T13:05:36Z"
+    "fetched": "2026-11-30T13:55:20Z"
   }
 }
